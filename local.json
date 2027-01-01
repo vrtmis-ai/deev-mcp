@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "deev": {
+      "command": "deev",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

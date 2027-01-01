@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deev": {
+      "type": "http",
+      "url": "https://mcp.deevapp.com/mcp"
+    }
+  }
+}
